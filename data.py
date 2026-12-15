@@ -1,0 +1,2 @@
+PASSWORD = "qwerty"
+URL = "https://qa-desk.education-services.ru/"
